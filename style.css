@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a0033 0%, #330066 50%, #1a0033 100%);
+    font-family: 'Arial', sans-serif;
+    color: #00ff00;
+}
+
+.game-container {
+    text-align: center;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 800px;
+    margin-bottom: 20px;
+    gap: 30px;
+}
+
+.player-score,
+.computer-score {
+    flex: 1;
+}
+
+.player-score h2,
+.computer-score h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+}
+
+.player-score p,
+.computer-score p {
+    font-size: 48px;
+    font-weight: bold;
+    color: #00ff00;
+    text-shadow: 0 0 20px #00ff00, 0 0 40px #00ff00;
+}
+
+.game-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+    letter-spacing: 3px;
+}
+
+#pongCanvas {
+    display: block;
+    background-color: #000;
+    border: 3px solid #00ff00;
+    box-shadow: 0 0 20px #00ff00, inset 0 0 20px rgba(0, 255, 0, 0.1);
+    cursor: none;
+}
+
+.instructions {
+    margin-top: 20px;
+    color: #00ff00;
+    font-size: 14px;
+    text-shadow: 0 0 10px #00ff00;
+}
+
+.instructions p {
+    margin: 5px 0;
+}
+
+.instructions strong {
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+@media (max-width: 850px) {
+    .scoreboard {
+        width: 90vw;
+    }
+
+    #pongCanvas {
+        width: 90vw;
+        height: auto;
+    }
+}
